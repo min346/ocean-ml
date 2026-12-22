@@ -1,0 +1,13 @@
+# YOLO dataset config. Created by src/prepare_data.py from CoralscapesV2 (Apache 2.0):
+# https://huggingface.co/datasets/josauder/coralscapesV2
+# Paths are relative to the repo root, so run the scripts from there.
+path: data/processed
+train: images/train
+val: images/val
+test: images/test # use once, for the final model only
+
+names:
+  0: fish
+  1: coral_alive
+  2: coral_bleached
+  3: coral_dead

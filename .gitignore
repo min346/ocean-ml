@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ocean-ml: datasets, training output and model weights are too large for Git
+/data/
+/runs/
+*.pt
