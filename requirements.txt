@@ -1,0 +1,10 @@
+# Versions used on the GPU machine (Python 3.14). On a computer with a screen, opencv-python also works.
+ultralytics==8.4.254
+opencv-python-headless==5.1.0.95
+torch==2.11.0
+huggingface_hub==2.8.0
+pyarrow==26.0.1
+scipy==1.18.1
+numpy==2.5.5
+pillow==13.0.0
+PyYAML==6.0.4
