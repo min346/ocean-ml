@@ -1,0 +1,6 @@
+,true_fish,true_coral_alive,true_coral_bleached,true_coral_dead,true_background
+pred_fish,678,3,0,0,563
+pred_coral_alive,2,929,20,97,784
+pred_coral_bleached,0,6,102,5,70
+pred_coral_dead,0,18,2,133,116
+pred_background,2183,872,196,614,0
